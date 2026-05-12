@@ -1,0 +1,17 @@
+{
+  "name": "ai-guide",
+  "version": "1.0.0",
+  "description": "AI 学习指南 - 零基础搞懂 AI",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "keywords": ["AI", "教程", "新手"],
+  "author": "张中天",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
